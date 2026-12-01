@@ -1,5 +1,13 @@
 # Emberwild
 
+[![make.fun · best-survival-game-20261130-2200](https://make.fun/badge/best-survival-game-20261130-2200.svg)](https://make.fun/bounty/best-survival-game-20261130-2200?utm_source=github&utm_medium=readme&utm_campaign=best-survival-game-20261130-2200)
+[![rank](https://make.fun/badge/best-survival-game-20261130-2200/zzlau777/survival-game/rank.svg)](https://make.fun/bounty/best-survival-game-20261130-2200/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-survival-game-20261130-2200)
+[![reward](https://make.fun/badge/best-survival-game-20261130-2200/zzlau777/survival-game/reward.svg)](https://make.fun/bounty/best-survival-game-20261130-2200?utm_source=github&utm_medium=readme&utm_campaign=best-survival-game-20261130-2200)
+
+Entry for make.fun's **best-survival-game-20261130-2200** bounty: make the
+best survival game — gather by day, build before dusk, and hold the
+firelight when the wolves come at night.
+
 A survival game of firelight and wolves, in plain HTML5 Canvas and ES
 modules — no engine, no build step, no network. Open `game/index.html`
 from any static server (or run `node serve.ts` and visit
